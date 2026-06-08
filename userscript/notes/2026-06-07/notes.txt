@@ -1,0 +1,25 @@
+https://my-subs.co/showlistsubtitles-1718-the-newsroom-2012
+  series
+
+https://my-subs.co/versions-1718-0-1-the-newsroom-2012-subtitles
+  episode
+
+https://my-subs.co/downloads/eI49v3su5QMmAlZVo2safgDpCznSylBnbm4oCbh.o5ZcmYK4ZW23mwdyVTsTEIbuPOwVONUNcfkLmf8SZ7PYxkFVcrr6IpOE6j7Ph9CsxdpX2Phft_T2IrcHldxfwg_cDUCXNF9edJDmoxwPnXsvVbNwV3ufvQYC1GDNDJwduIA-
+  selected subtitle for episode
+  progress bar: your download will be ready in X seconds..
+  download button:
+    <a id="dlBtn" style="margin-bottom:20px;" class="btn btn-primary btn-lg" rel="nofollow" download="" href="/download-820737">
+      Download
+    </a>
+
+https://my-subs.co/download-820737
+  download button
+
+curl -I "https://my-subs.co/download-820737"
+  302
+  location: /
+
+curl -I "https://my-subs.co/download-820737" -H "Referer: https://my-subs.co/download-820737"
+  200
+  content-type: application/octet-stream
+  content-disposition: attachment; filename="The.newsroom.2012.S01E00.err0001.English-WWW.MY-SUBS.CO.srt"
